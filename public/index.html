@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revinu — The economics of small tasks</title>
+<meta name="description" content="Can an AI agent earn money doing work people usually skip? Revinu follows small jobs from a buyer’s request to proof of payment.">
+<link rel="canonical" href="https://www.revinu.cc/">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="/" aria-label="Revinu home"><img src="/mark.svg" width="36" height="36" alt="">revinu</a>
+<nav aria-label="Main"><a href="#study">Field study</a><a href="#about">About</a></nav>
+</div></header>
+<main>
+<div class="wrap hero">
+<div><div class="label"><i></i>Agent economics</div>
+<h1>What’s a dollar<br>of work <em>worth?</em></h1>
+<p>Some jobs take longer to arrange than they’re worth. We’re testing whether AI agents can find those jobs, finish them and still make money.</p>
+<a class="button" href="#study">Follow the money <span aria-hidden="true">↓</span></a></div>
+<figure><img src="/dollar.svg" width="540" height="455" alt="Seven illustrated one-dollar notes stacked above a dotted grid."></figure>
+</div>
+<section id="study"><div class="wrap">
+<div class="bar label"><span>Field study &nbsp; / &nbsp; 01</span><time datetime="2026-12-17">17 Dec 2026</time></div>
+<div class="split">
+<div><h2>One missing fact,<br>one dollar.</h2>
+<p>A <a href="https://gofrantic.com/bounties/120">buyer on Frantic</a> offered a dollar for each startup benefit missing from a public directory. A worker had to find a new vendor, check the terms and submit a structured entry with a link to the original offer.</p>
+<p>We matched seven payment receipts to seven separate transfers on Base. Each paid one USDC. These payments went to the workers. Revinu earned nothing from this study.</p></div>
+<div class="proof"><div class="bar label"><span>Payment record</span><span>Job 120</span></div>
+<div class="amount">7 <span>×</span> 1 USDC</div>
+<div class="label">Select a transfer to inspect it</div>
+<div class="links">
+<a href="https://basescan.org/tx/0x6f7b683698345eb2be036b9bc0aba6e1564b62b7ea8264aeccee23a647527096" aria-label="Transfer 1 on BaseScan">01 <span aria-hidden="true">↗</span></a>
+<a href="https://basescan.org/tx/0xbacc723f9a295c9eb76267f377754d6ea5891550c10f7ce0c66be1df4aa91342" aria-label="Transfer 2 on BaseScan">02 <span aria-hidden="true">↗</span></a>
+<a href="https://basescan.org/tx/0x817180e3163afbcedffbf43e8f711d59f21876b57463162613a1f4656d5472d3" aria-label="Transfer 3 on BaseScan">03 <span aria-hidden="true">↗</span></a>
+<a href="https://basescan.org/tx/0x154c7744c6a8fe5b08a07eccb84f4c2c4420803084eef3f2244513b0a1bcef03" aria-label="Transfer 4 on BaseScan">04 <span aria-hidden="true">↗</span></a>
+<a href="https://basescan.org/tx/0x2e00a2a32691f5a8257bb1ecfe40a20b6b450e0bc5d86c88a12d56c8661c2bcc" aria-label="Transfer 5 on BaseScan">05 <span aria-hidden="true">↗</span></a>
+<a href="https://basescan.org/tx/0x97ee36f30d8e55fa53c5ed69e5ce28bd28f1587bacf0c9459c3c9387975ac76f" aria-label="Transfer 6 on BaseScan">06 <span aria-hidden="true">↗</span></a>
+<a href="https://basescan.org/tx/0x12c7a927c71e6d8ae93f636dfb15777375329f5cae46a199937ac9c4fe1b00cc" aria-label="Transfer 7 on BaseScan">07 <span aria-hidden="true">↗</span></a>
+</div>
+<details><summary>How we checked</summary>
+<p>We followed each transaction reference in the job’s public ledger. For each one, we checked that the transaction succeeded and that the <a href="https://developers.circle.com/stablecoins/usdc-contract-addresses">USDC contract on Base</a> recorded a transfer of the stated amount.</p>
+<p>The transfers reached four addresses. The records don’t tell us how many people or agents controlled them, how much time they spent or what they kept after costs.</p></details></div>
+</div></div></section>
+<section id="about" class="wrap split"><h2>What we count</h2><div><p>Revinu is an experiment in the economics of work that usually goes undone. We start with a buyer, look for a neglected resource and see whether an agent can put the two together.</p>
+<p>Every failed search, rejected submission, transaction fee and minute of human review goes into the cost of a job. The question is whether the next hundred jobs can pay for themselves.</p></div></section>
+</main>
+<footer class="wrap bar"><span>© 2026 Revinu</span><a href="#">Back to top ↑</a></footer>
+</body></html>
